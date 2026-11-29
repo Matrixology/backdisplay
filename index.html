@@ -65,6 +65,14 @@ nav a{color:var(--ink2)} nav a:hover{color:var(--ink)}
 .card p{margin:0;color:var(--ink2);font-size:15px}
 .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,#dcf3ee,#ffefdc)}
 
+/* video */
+.video{position:relative;aspect-ratio:16/9;max-width:900px;margin:32px auto 0;border-radius:24px;overflow:hidden;box-shadow:0 30px 80px rgba(10,60,55,.22);background:#06302c}
+.video button{position:absolute;inset:0;width:100%;border:0;cursor:pointer;background:radial-gradient(600px 340px at 80% 10%,rgba(242,157,56,.35),transparent 60%),linear-gradient(135deg,#06302c,#0f9d8a);color:#fff;font:inherit;display:grid;place-items:center;align-content:center;gap:14px}
+.video .play{width:84px;height:84px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3);transition:transform .15s}
+.video button:hover .play{transform:scale(1.08)}
+.video .play svg{width:34px;height:34px;margin-left:5px;fill:var(--brand)}
+.video small{font-size:13px;opacity:.85}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 /* gallery */
 .gallery{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 20px 10px;margin:0 -20px}
 .gallery img{width:min(620px,82vw);flex:none;border-radius:18px;scroll-snap-align:center;box-shadow:var(--shadow);background:#fff}
@@ -161,6 +169,19 @@ body.lock{overflow:hidden}
   </div>
 </section>
 
+<section id="video" style="padding-top:24px">
+  <div class="wrap" style="text-align:center">
+    <div class="eyebrow">See it in action</div>
+    <h2 style="margin-top:8px">BackDisplay in 30 seconds</h2>
+    <div class="video" id="vid">
+      <button type="button" aria-label="Play the BackDisplay video">
+        <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>
+        <b style="font-size:18px">Watch the video</b>
+        <small>Plays from YouTube when you press play</small>
+      </button>
+    </div>
+  </div>
+</section>
 <section id="features">
   <div class="wrap">
     <div class="eyebrow">On the back</div>
@@ -250,6 +271,11 @@ body.lock{overflow:hidden}
 <div class="toast" id="toast">Copied</div>
 
 <script src="config.js"></script>
+<script>
+document.querySelector("#vid button").onclick = () => {
+  document.getElementById("vid").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/c_WdDji-ldU?autoplay=1&rel=0" title="BackDisplay video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+};
+</script>
 <script>
 (function () {
   var c = window.REARDECK || {};
