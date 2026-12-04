@@ -73,6 +73,14 @@
 **Languages:** English, 中文 (简体), हिन्दी, العربية, Deutsch, Français, Español
 
 <p align="center">
+  <img src="img/shot-8.png" width="420" alt="Reminders">
+  <img src="img/shot-9.png" width="420" alt="Timer">
+</p>
+<p align="center">
+  <img src="img/shot-10.png" width="420" alt="Stopwatch">
+  <img src="img/shot-11.png" width="420" alt="Markets">
+</p>
+<p align="center">
   <img src="img/shot-2.png" width="420" alt="Screenshot">
   <img src="img/shot-3.png" width="420" alt="Screenshot">
 </p>
