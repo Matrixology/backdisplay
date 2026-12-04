@@ -3,12 +3,12 @@
  * Leave a value as "" and its button or card is hidden from the page.
  */
 window.BACKDISPLAY = {
-  version: "1.5.6",
+  version: "1.5.7",
   // Where the APK is downloaded from. A GitHub Release link is best (free, no size limit),
   // e.g. "https://github.com/YOURNAME/backdisplay/releases/latest/download/BackDisplay.apk"
   apkUrl: "https://github.com/Matrixology/backdisplay/releases/latest/download/BackDisplay.apk",
   apkSize: "50 MB",                 // e.g. "28 MB"
-  apkSha256: "1dc58f066f43f3caec3290420558b4c3f3cbca8cdf2f85fb062333be9f30ded0",               // optional: lets careful users check the file
+  apkSha256: "766aa2a048c79205599ffc9ec3e34f999c23830bbfba4a4a3d3aecc1508036df",               // optional: lets careful users check the file
   email: "matrixology@gmail.com",
   privacyUrl: "privacy.html",
   // Visitor counting with GoatCounter (no cookies, no personal data): your code from
