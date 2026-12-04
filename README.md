@@ -11,13 +11,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Matrixology/backdisplay/releases/latest/download/BackDisplay.apk"><b>⬇ Download the latest APK</b></a>
+  <a href="https://github.com/Matrixology/backdisplay-releases/releases/latest/download/BackDisplay.apk"><b>⬇ Download the latest APK</b></a>
   &nbsp;·&nbsp;
   <a href="https://matrixology.github.io/backdisplay/">Website</a>
   &nbsp;·&nbsp;
   <a href="https://matrixology.github.io/backdisplay/#support">Support the app</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Matrixology/backdisplay/releases">All releases</a>
+  <a href="https://github.com/Matrixology/backdisplay-releases/releases">All releases</a>
 </p>
 
 <p align="center">
@@ -94,7 +94,7 @@ Android 14 or newer, HyperOS. On phones without a rear screen the app does nothi
 
 ## Install
 
-1. **Download** [`BackDisplay.apk`](https://github.com/Matrixology/backdisplay/releases/latest/download/BackDisplay.apk) on the phone. If Android asks, allow your browser to install apps.
+1. **Download** [`BackDisplay.apk`](https://github.com/Matrixology/backdisplay-releases/releases/latest/download/BackDisplay.apk) on the phone. If Android asks, allow your browser to install apps.
 2. **Install Shizuku.** [Shizuku](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) is free on Google Play.
 3. **Open BackDisplay and follow its guide.** It helps you start Shizuku and asks for the few permissions it uses (notifications, calls, microphone, camera, display over apps, battery).
 4. **Turn the phone over.** Pick a clock and a background, and add the apps and widgets you want on the back.
@@ -107,7 +107,7 @@ Shizuku has to be started again after every reboot: open Shizuku and tap **Start
 
 ### Updating
 
-Download the new APK from [Releases](https://github.com/Matrixology/backdisplay/releases/latest) and install it over the old one. Your settings are kept.
+Download the new APK from [Releases](https://github.com/Matrixology/backdisplay-releases/releases/latest) and install it over the old one. Your settings are kept.
 
 ### Check the download (optional)
 
@@ -138,6 +138,6 @@ BackDisplay is free and made by one developer. If it makes your phone better, an
 
 ## About this repository
 
-This repository hosts the BackDisplay website (GitHub Pages) and the APK downloads (Releases). The app's source code isn't published here. To report a problem, use **Report a problem** in the app, or [open an issue](https://github.com/Matrixology/backdisplay/issues).
+This repository hosts the BackDisplay website (GitHub Pages). APK downloads are in [backdisplay-releases](https://github.com/Matrixology/backdisplay-releases/releases). The app's source code isn't published here. To report a problem, use **Report a problem** in the app, or [open an issue](https://github.com/Matrixology/backdisplay/issues).
 
 BackDisplay is an independent app. It is not affiliated with Xiaomi, Google or Shizuku. Xiaomi and HyperOS are trademarks of their owners.

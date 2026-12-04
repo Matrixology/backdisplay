@@ -6,7 +6,7 @@ window.BACKDISPLAY = {
   version: "1.5.7",
   // Where the APK is downloaded from. A GitHub Release link is best (free, no size limit),
   // e.g. "https://github.com/YOURNAME/backdisplay/releases/latest/download/BackDisplay.apk"
-  apkUrl: "https://github.com/Matrixology/backdisplay/releases/latest/download/BackDisplay.apk",
+  apkUrl: "https://github.com/Matrixology/backdisplay-releases/releases/latest/download/BackDisplay.apk",
   apkSize: "50 MB",                 // e.g. "28 MB"
   apkSha256: "766aa2a048c79205599ffc9ec3e34f999c23830bbfba4a4a3d3aecc1508036df",               // optional: lets careful users check the file
   email: "matrixology@gmail.com",
