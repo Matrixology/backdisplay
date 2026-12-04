@@ -62,7 +62,7 @@
 <main id="app" class="hidden">
   <section>
     <h2><span class="grow">Notices</span><button id="add">+ New notice</button></h2>
-    <p class="muted">Every copy of the app (website and Play) checks for notices when it opens and every 6 hours. The first notice with <b>On</b> ticked that matches the phone is shown. Empty targeting fields mean every phone.</p>
+    <p class="muted">Every copy of the app checks for notices when it opens and every 6 hours. The first notice with <b>On</b> ticked that matches the phone is shown. Empty targeting fields mean every phone.</p>
     <div id="notices"></div>
   </section>
 
@@ -173,9 +173,9 @@ async function loadNotices() {
 function addNotice() {
   const id = "n" + new Date().toISOString().replace(/\D/g, "").slice(0, 14);
   const card = noticeCard(id, {
-    on: false, block: false, title: "BackDisplay has moved",
-    message: "This version no longer works. Get the new one from Google Play.",
-    button: "Open Play Store", link: "https://play.google.com/store/apps/details?id=com.ezilife.reardeck",
+    on: false, block: false, title: "Update available",
+    message: "A newer version of BackDisplay is available.",
+    button: "Download", link: "https://matrixology.github.io/backdisplay/",
     belowVersion: "", build: "web", model: "",
   }, true);
   const list = $("notices");
@@ -197,10 +197,10 @@ function noticeCard(id, d, isNew = false) {
       <label>Button text<input type="text" data-k="button" maxlength="40"></label>
     </div>
     <label>Message<textarea data-k="message" maxlength="600"></textarea></label>
-    <label>Button link<input type="text" data-k="link" placeholder="https://play.google.com/store/apps/details?id=..."></label>
+    <label>Button link<input type="text" data-k="link" placeholder="https://..."></label>
     <div class="row">
       <label>Only app versions below (empty = all)<input type="text" data-k="belowVersion" placeholder="e.g. 1.6.0"></label>
-      <label>Only this build<select data-k="build"><option value="">Website and Play</option><option value="web">Website (BackDisplay)</option><option value="play">Play (Rear Deck)</option></select></label>
+      <label>Only this build<select data-k="build"><option value="">All builds</option><option value="web">Website build</option><option value="play">Store build</option></select></label>
       <label>Only models containing (empty = all)<input type="text" data-k="model" placeholder="e.g. 25113"></label>
     </div>
     <div class="actions">

@@ -2,14 +2,13 @@
  * BackDisplay website settings. This is the only file you need to edit.
  * Leave a value as "" and its button or card is hidden from the page.
  */
-window.REARDECK = {
+window.BACKDISPLAY = {
   version: "1.5.6",
   // Where the APK is downloaded from. A GitHub Release link is best (free, no size limit),
-  // e.g. "https://github.com/YOURNAME/reardeck/releases/latest/download/RearDeck.apk"
+  // e.g. "https://github.com/YOURNAME/backdisplay/releases/latest/download/BackDisplay.apk"
   apkUrl: "https://github.com/Matrixology/backdisplay/releases/latest/download/BackDisplay.apk",
   apkSize: "50 MB",                 // e.g. "28 MB"
   apkSha256: "1dc58f066f43f3caec3290420558b4c3f3cbca8cdf2f85fb062333be9f30ded0",               // optional: lets careful users check the file
-  playUrl: "",
   email: "matrixology@gmail.com",
   privacyUrl: "privacy.html",
   // Visitor counting with GoatCounter (no cookies, no personal data): your code from

@@ -154,7 +154,6 @@ body.lock{overflow:hidden}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg>
           Download APK
         </a>
-        <a class="btn ghost" id="play" href="#">Get it on Google Play</a>
         <a class="btn ghost" href="#support">Support the app</a>
       </div>
       <div class="meta" id="apkmeta"></div>
@@ -278,13 +277,11 @@ document.querySelector("#vid button").onclick = () => {
 </script>
 <script>
 (function () {
-  var c = window.REARDECK || {};
+  var c = window.BACKDISPLAY || {};
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (m) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]; }); }
 
   $("apk").href = c.apkUrl || "#";
-  $("play").href = c.playUrl || "#";
-  if (!c.playUrl) $("play").style.display = "none";
   $("apkmeta").textContent = ["Version " + (c.version || ""), c.apkSize, "Android 14+"].filter(Boolean).join(" · ")
     + (c.apkSha256 ? "  ·  SHA-256 " + c.apkSha256.slice(0, 16) + "…" : "");
   ["privacy", "privacy2"].forEach(function (id) { $(id).href = c.privacyUrl || "#"; });
@@ -329,10 +326,6 @@ document.querySelector("#vid button").onclick = () => {
       (c.cardUrl ? '<a class="btn ghost small" href="' + esc(c.cardUrl) + '" target="_blank" rel="noopener">' + esc(c.cardLabel || "Pay by card") + '</a>' : "") +
       (c.membershipUrl ? '<a class="btn ghost small" href="' + esc(c.membershipUrl) + '" target="_blank" rel="noopener">' + esc(c.membershipLabel || "Monthly support") + '</a>' : "") +
       '</div>');
-  }
-  if (c.playUrl) {
-    card("▶️", "Buy Pro on Google Play", "Paying through Google Play also supports the app, and gets you automatic updates.",
-      '<div class="cta" style="margin-top:14px"><a class="btn ghost small" href="' + esc(c.playUrl) + '" target="_blank" rel="noopener">Open Google Play</a></div>');
   }
   $("ways").innerHTML = cards.join("") ||
     '<div class="card support-empty"><p>Support options are coming soon.</p></div>';
